@@ -54,7 +54,7 @@ The AI track prioritizes practical AI systems and LLM applications. Deep learnin
 | AI-07 | Deployment, monitoring, and LLMOps | Not started |
 | Optional | Deep learning and custom model training | Not started |
 
-See [the full roadmap](learning-roadmap.md), [AI specialization details](11-ai-engineering/README.md), and [current progress](progress.md).
+See [the full roadmap](learning-roadmap.md), [AI specialization details](11-ai-engineering/README.md), [current progress](progress.md), and the [portfolio project index](projects/README.md).
 
 ## Repository structure
 
@@ -71,6 +71,8 @@ See [the full roadmap](learning-roadmap.md), [AI specialization details](11-ai-e
 ├── 09-cloud-platforms/
 ├── 10-capstone-projects/
 ├── 11-ai-engineering/
+├── projects/
+├── profile/
 ├── resources/
 ├── learning-roadmap.md
 ├── progress.md
@@ -99,9 +101,8 @@ Tools will be added to this list when they become part of the practical workflow
 
 ## Related work
 
-- [University database project](https://github.com/mahdi-hadari-data/sql-server-university-database)
-
-More project repositories will be linked here as they are prepared.
+- [University Management Database](https://github.com/mahdi-hadari-data/sql-server-university-database)
+- [Portfolio project status](projects/README.md)
 
 ## Language
 
