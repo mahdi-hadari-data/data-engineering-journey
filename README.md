@@ -1,21 +1,32 @@
-# Data Engineering Journey
+# Data Engineering & AI Systems Journey
 
-A structured, hands-on journey from database fundamentals to practical data engineering.
+A structured, hands-on journey toward building reliable data platforms and practical AI-powered data applications.
 
-**Focus:** SQL Server, database design, Python, data pipelines, data warehousing, orchestration, distributed processing, and cloud data platforms.
+**Primary engineering track:** SQL Server, database design, Python, data pipelines, data warehousing, orchestration, distributed processing, and cloud data platforms.
+
+**Specialization track:** applied AI, machine-learning literacy, LLM applications, retrieval-augmented generation (RAG), AI agents, and production operations.
 
 > This repository documents work as it is learned and practiced. Progress is evidence-based: topics are marked complete only after implementation and review.
 
 ## About this repository
 
-This is the learning and engineering journal behind a growing Data Engineering portfolio. It contains:
+This is the learning and engineering journal behind a growing technical portfolio. It contains:
 
-- A staged roadmap with clear prerequisites.
-- Concise technical notes and practical exercises.
+- A staged Data Engineering core curriculum.
+- A dependent AI Engineering specialization track.
+- Concise technical notes, practical exercises, and project documentation.
 - Learning logs that record implementation, mistakes, and improvements.
-- Project documentation and reproducible examples as they are built.
 
-## Learning path
+## Learning architecture
+
+The curriculum has two connected tracks, not two competing beginner roadmaps:
+
+1. **Data Engineering core** — the foundation and primary career path. It develops the ability to collect, transform, store, orchestrate, and serve reliable data.
+2. **AI Engineering specialization** — introduced progressively after the required Python and data foundations. It develops the ability to build, evaluate, and operate AI-powered applications grounded in reliable data.
+
+The AI track prioritizes practical AI systems and LLM applications. Deep learning and custom model training are advanced branches, not prerequisites for every RAG or AI application project.
+
+## Core Data Engineering roadmap
 
 | Stage | Area | Status |
 |---|---|---|
@@ -30,7 +41,20 @@ This is the learning and engineering journal behind a growing Data Engineering p
 | 09 | Cloud data platforms | Not started |
 | 10 | End-to-end portfolio projects | Not started |
 
-See [the full roadmap](learning-roadmap.md) and [current progress](progress.md).
+## AI Engineering specialization
+
+| Module | Area | Status |
+|---|---|---|
+| AI-01 | AI, ML, and responsible-use foundations | Not started |
+| AI-02 | Practical machine-learning fundamentals | Not started |
+| AI-03 | LLM application development and APIs | Not started |
+| AI-04 | Embeddings, retrieval, and vector search | Not started |
+| AI-05 | RAG system design and evaluation | Not started |
+| AI-06 | AI agents and tool integration | Not started |
+| AI-07 | Deployment, monitoring, and LLMOps | Not started |
+| Optional | Deep learning and custom model training | Not started |
+
+See [the full roadmap](learning-roadmap.md), [AI specialization details](11-ai-engineering/README.md), and [current progress](progress.md).
 
 ## Repository structure
 
@@ -46,6 +70,7 @@ See [the full roadmap](learning-roadmap.md) and [current progress](progress.md).
 ├── 08-engineering-tools/
 ├── 09-cloud-platforms/
 ├── 10-capstone-projects/
+├── 11-ai-engineering/
 ├── resources/
 ├── learning-roadmap.md
 ├── progress.md
@@ -66,10 +91,11 @@ Tools will be added to this list when they become part of the practical workflow
 ## Working principles
 
 1. Understand the problem before writing code.
-2. Prefer small, reproducible exercises over passive note-taking.
-3. Keep examples safe: never commit credentials, private data, or production connection strings.
-4. Explain design decisions and trade-offs.
-5. Record unfinished work honestly; do not claim skills without evidence.
+2. Build foundations before adopting advanced tools.
+3. Prefer small, reproducible exercises over passive note-taking.
+4. Keep examples safe: never commit credentials, private data, or production connection strings.
+5. Evaluate AI systems for quality, security, reliability, latency, and cost—not only whether a demo works.
+6. Record unfinished work honestly; do not claim skills without evidence.
 
 ## Related work
 
