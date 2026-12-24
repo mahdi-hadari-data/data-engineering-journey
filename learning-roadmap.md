@@ -1,6 +1,13 @@
-# Data Engineering Roadmap
+# Data Engineering & AI Systems Roadmap
 
-This roadmap defines the learning sequence for this repository. Stages are completed in order; later tools do not replace understanding of earlier foundations.
+This roadmap defines two connected learning tracks:
+
+- **Core track — Data Engineering:** the primary foundation and career path.
+- **Specialization track — AI Engineering:** a staged extension for building practical AI-powered applications and data systems.
+
+The tracks are intentionally not studied at full intensity in parallel. The Data Engineering foundations come first; AI topics are introduced when their prerequisites are in place.
+
+# Part I — Core Data Engineering Track
 
 ## Stage 01 — Computer and database foundations
 
@@ -192,25 +199,124 @@ This roadmap defines the learning sequence for this repository. Stages are compl
 
 **Exit evidence:** Deliver at least one reproducible end-to-end project, explain its architecture and trade-offs, and demonstrate the ability to troubleshoot it.
 
-## Complementary track — AI for data systems
+# Part II — AI Engineering Specialization
 
-AI is a complementary specialization, not a replacement for the core Data Engineering sequence.
+**Purpose:** Extend data engineering skills into the design and operation of AI-powered applications, especially applications grounded in reliable business data.
 
-- AI and machine-learning fundamentals.
-- Data requirements for AI/ML systems.
-- APIs and model-serving concepts.
-- LLM application patterns and retrieval-augmented generation (RAG).
-- Data ingestion, quality, storage, and monitoring for AI workloads.
+This is an applied engineering track, not a commitment to become an AI researcher or train foundation models from scratch. It begins after Python fundamentals and the initial data engineering foundation are established. Some modules can be studied alongside later core stages when prerequisites are met.
 
-This track becomes more substantial after the core SQL, Python, pipeline, and warehouse foundations are in place.
+## AI-01 — AI, machine-learning, and responsible-use foundations
 
-## Completion policy
+- AI, machine learning, deep learning, and generative AI: distinctions and use cases.
+- Training, inference, models, tokens, context windows, and APIs.
+- Practical statistics and probability needed to interpret model behavior.
+- Data quality, bias, privacy, and responsible AI fundamentals.
+- Choosing between deterministic software, an existing model API, and custom ML.
+
+**Exit evidence:** Explain the main AI approaches and select a reasonable approach for a defined problem.
+
+## AI-02 — Practical machine-learning fundamentals
+
+- Supervised and unsupervised learning.
+- Regression, classification, clustering, and anomaly detection.
+- Train, validation, and test datasets.
+- Feature preparation and leakage.
+- Baseline models and common evaluation metrics.
+- Introductory scikit-learn workflows.
+- Overfitting, underfitting, and generalization.
+
+**Exit evidence:** Train and evaluate a small model on a suitable dataset and explain its limitations.
+
+## AI-03 — LLM application development
+
+- Calling model APIs from Python.
+- Prompt structure and instruction design.
+- Structured outputs and schema validation.
+- Tool/function calling concepts.
+- Context-window limits, token use, latency, and cost.
+- Managing keys and secrets safely.
+- Deterministic application logic around probabilistic model outputs.
+
+**Exit evidence:** Build a small Python application that calls a model API, validates its output, and handles errors safely.
+
+## AI-04 — Embeddings, retrieval, and vector search
+
+- Text preprocessing and chunking strategies.
+- Embeddings and semantic similarity.
+- Vector search and metadata filtering.
+- Vector indexes and vector database concepts.
+- Hybrid retrieval and keyword search.
+- Updating and governing searchable knowledge sources.
+
+**Exit evidence:** Build a small retrieval workflow and evaluate whether it retrieves relevant source material.
+
+## AI-05 — Retrieval-Augmented Generation (RAG)
+
+- RAG architecture and data flow.
+- Document ingestion, parsing, chunking, embedding, and indexing.
+- Retrieval, reranking, context construction, and generation.
+- Grounded responses, citations, and refusal behavior.
+- Retrieval and answer-quality evaluation.
+- Access control, data isolation, prompt injection, and sensitive-data risks.
+
+**Exit evidence:** Build and evaluate a RAG application over a controlled knowledge source; document failure cases and safeguards.
+
+## AI-06 — AI agents and tool integration
+
+- Agents versus fixed workflows.
+- Tool use and function calling.
+- State, memory, planning, and orchestration concepts.
+- Human approval and bounded autonomy.
+- Multi-step workflow reliability and failure handling.
+- Security boundaries and least-privilege tool access.
+
+**Exit evidence:** Build a constrained agent or tool-using workflow with explicit permissions, observable steps, and safe failure behavior.
+
+## AI-07 — Deployment, monitoring, and LLMOps
+
+- Packaging and deploying AI-backed applications.
+- Versioning prompts, models, datasets, and application code.
+- Evaluation datasets and regression testing.
+- Monitoring quality, latency, cost, and errors.
+- Tracing and observability.
+- Security, privacy, rate limits, and operational controls.
+- CI/CD and rollback considerations for AI applications.
+
+**Exit evidence:** Deploy a small AI application and demonstrate repeatable evaluation and basic monitoring.
+
+## Optional advanced branch — Deep learning and custom model development
+
+This branch is pursued only when a target role or project requires it.
+
+- Linear algebra, calculus, and probability in greater depth.
+- Neural networks and backpropagation.
+- PyTorch fundamentals.
+- Training and fine-tuning concepts.
+- Transformer architecture and deeper NLP.
+- GPU use and experiment tracking.
+
+It is not a mandatory prerequisite for building API-based LLM applications or practical RAG systems.
+
+# Part III — Integrated portfolio direction
+
+The strongest portfolio projects should connect both tracks rather than present disconnected demos.
+
+Possible progression:
+
+1. **Data platform project:** ingest, validate, transform, and warehouse business data.
+2. **Analytics project:** expose trustworthy warehouse outputs through Power BI.
+3. **AI knowledge assistant:** build a RAG application over approved project documentation or business data.
+4. **Production-minded extension:** add evaluation, access controls, logging, cost monitoring, and deployment documentation.
+
+The AI project must use data the learner is authorized to access. Never publish private records, credentials, or confidential business information.
+
+# Completion policy
 
 A topic is not marked **Completed** merely because its material was read. Completion requires:
 
 1. A clear explanation in the learner's own words.
 2. A practical exercise or implementation.
-3. A review of mistakes and edge cases.
+3. A review of mistakes, limitations, and edge cases.
 4. Evidence saved in this repository when appropriate.
 
-The roadmap may be refined as tools and industry practices evolve, but the foundational sequence should remain stable.
+The core Data Engineering sequence remains the priority. AI specialization work is introduced at the appropriate prerequisite gates and must not repeatedly interrupt the core learning sequence.
